@@ -8,7 +8,7 @@ This is the public half. The rest stays private for now.
 
 ## Focus Areas
 
-- **Systems & Security**: PS4 homebrew (btaudio4, entry4), bare metal systems (amethyst-os, pemu), and private exploit and hardening work via Vyralis
+- **Systems & Security**: PS4 homebrew (btaudio4, entry4, autojb4), bare metal systems (amethyst-os, pemu), and private exploit and hardening work via Vyralis
 - **AI Systems**: CPU first inference (QuickLM), interpretability, steering and fine tuning, and LLM building LLM research via SI and Anymake
 - **Local Tools**: private by default utilities for song ID, prediction, data and messaging (openzam, simplesp, patchdb, lyven)
 
